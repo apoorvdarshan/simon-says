@@ -418,6 +418,12 @@ h1 {
   margin-top: 5px;
 }
 
+.footer-visits {
+  font-size: 13px;
+  color: #888;
+  margin-top: -8px; /* sit just under the credit line */
+}
+
 .btn {
   -webkit-tap-highlight-color: transparent; /* Chrome/Safari/Android */
 }
