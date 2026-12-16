@@ -1,59 +1,38 @@
-# 🐉 Simon Says – How to Train Your Dragon Edition
+# Simon Says – How to Train Your Dragon Edition
 
-A fantasy-themed memory game based on **Simon Says**, inspired by *How to Train Your Dragon*. Built using **HTML**, **CSS**, and **JavaScript**, this version features custom icons, sounds, glowing animations, and hidden easter eggs to enhance the player experience.
+Watch the dragon, axe, fire and helmet light up, then repeat the pattern from memory. Each level adds one random flash. How long can you keep the sequence going?
 
-## 🔗 Live Demo
+**[Play in your browser](https://simon-says.apoorvdarshan.com)** · [Watch gameplay on YouTube](https://www.youtube.com/watch?v=A43GjLVSFOc) · [View the source](https://github.com/apoorvdarshan/simon-says)
 
-🎮 [Play Online](https://simon-says.apoorvdarshan.com)
+<img src="https://github.com/user-attachments/assets/f4d83c01-cc6b-4fcf-a840-9ac81e9ef62e" width="300" alt="Simon Says game board with four glowing, dragon-themed buttons">
 
-## 💻 Source Code
+## How to play
 
-📂 [GitHub Repository](https://github.com/apoorvdarshan/simon-says)
+Press **Start** and wait for the flashes to finish. Click or tap the buttons in the same order. Each button has its own sound, so you can follow the tune as well as the lights.
 
----
+Here's how a round might go:
 
-## 🎯 Features
+| Level | Pattern to repeat | Score after clearing it |
+| --- | --- | ---: |
+| 1 | Dragon | 1 |
+| 2 | Dragon → Fire | 2 |
+| 3 | Dragon → Fire → Fire | 3 |
 
-- 🧠 Classic Simon Says memory gameplay  
-- 🎨 Custom dragon-themed icons (Toothless, fire, axe, helmet)  
-- 🔊 **Sound effects** on button press  
-- 🌟 **Glow animation** for buttons  
-- 🐉 **Hidden easter eggs** – like a dragon roar after Game Over  
-- 📱 Fully responsive layout and UI design
+The same button can flash twice in a row. If you miss a step, listen for the dragon roar. **Game Over** shows your best score since you opened the page. Press **Start** to try again; reloading clears your best score.
 
-## 🛠️ Built With
+## Run locally
 
-- HTML5  
-- CSS3 (Flexbox, glowing hover, color theme)  
-- JavaScript (game logic, sounds, easter eggs)
+Clone the repository and open [index.html](index.html) in a browser. No build step or package installation is required.
 
-## 🖼️ Screenshot
+```sh
+git clone https://github.com/apoorvdarshan/simon-says.git
+cd simon-says
+```
 
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/f4d83c01-cc6b-4fcf-a840-9ac81e9ef62e" width="300"/>
-</p>
-> A glimpse of the dragon-themed UI with glowing buttons and custom icons 🐲
+To change the pace, look for `levelUp()` in [app.js](app.js). It schedules flashes 500 milliseconds apart. Increasing that interval gives players more time to follow the pattern. [style.css](style.css) controls the board layout and the glow effects.
 
+## Credits
 
-## 🎬 Gameplay Preview
+[Apoorv Darshan](https://github.com/apoorvdarshan) built this game for fun and to explore game logic, visual design and sound with HTML, CSS and JavaScript. Feedback and forks are welcome. If you enjoyed playing, consider starring the repository.
 
-📺 [Watch the full video on YouTube](https://www.youtube.com/watch?v=A43GjLVSFOc)
-
-
----
-
-## 🌐 Connect
-
-Created by [Apoorv Darshan](https://github.com/apoorvdarshan)  
-Open to feedback, forks, or improvements!
-
----
-
-## ⭐ Show Support
-
-If you enjoyed the game or found it inspiring, please consider giving the repo a **star** ⭐  
-It helps others discover it and motivates me to keep building fun projects like this!
-
-> 🧠 *This project was made purely for learning and fun.*  
-> No affiliation with DreamWorks or *How to Train Your Dragon*.  
-> Built to explore game logic, creative UI, sound design, and detail-focused development.
+[MIT License](LICENSE) · Unofficial fan project inspired by *How to Train Your Dragon*. No affiliation with DreamWorks or the franchise.
