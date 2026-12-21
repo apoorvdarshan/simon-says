@@ -3,7 +3,7 @@
 // if the count can't be loaded, nothing is shown.
 (() => {
   const VISITS_URL = "https://visits.apoorvdarshan.com/v1/simon-says";
-  const VISIT_DAY_KEY = "visit-day";
+  const VISIT_DAY_KEY = "simon-says:visit-day";
 
   function loadVisits(onCount) {
     if (
