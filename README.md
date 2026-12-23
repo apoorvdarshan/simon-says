@@ -4,7 +4,7 @@ A fantasy-themed memory game based on **Simon Says**, inspired by *How to Train 
 
 ## 🔗 Live Demo
 
-🎮 [Play Online](https://apoorvdarshan.github.io/simon-says/)
+🎮 [Play Online](https://simon-says.apoorvdarshan.com/)
 
 ## 💻 Source Code
 
